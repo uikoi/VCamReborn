@@ -1,0 +1,12 @@
+Package: com.vcam.reborn
+Name: VCamReborn
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Description: 系统级虚拟摄像头 - mediaserverd BWNodeOutput hook + AVFoundation 双重保障
+Maintainer: VCamReborn Team
+Author: VCamReborn Team
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Conflicts: com.local.vcameracrack
+Replaces: com.local.vcameracrack
+Provides: virtual-camera
